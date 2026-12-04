@@ -11,7 +11,7 @@
   "description": "A simple random quotes sending Telegram Bot.",
   "dependencies": {
     "dotenv": "^10.0.0",
-    "got": "^11.8.2",
+    "got": "^11.8.5",
     "grammy": "1.19.2"
   }
 }
